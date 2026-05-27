@@ -1,0 +1,60 @@
+internal/portal/src/common/Sidebar/Sidebar.tsx
+  s_0b8d3c782f8267::t_becbdf78a2cd2f 81,83-89
+  s_0b8d3c782f8267::t_4403ed80f6d54f 82
+internal/portal/src/app.scss
+  s_0b8d3c782f8267::t_81c88007d2fe05 36-40
+  s_0b8d3c782f8267::t_4c97a21a86b59e 87-92
+  s_0b8d3c782f8267::t_fded4c4c31c238 11-20
+  s_0b8d3c782f8267::t_c96b595f9145fd 64-66
+internal/portal/src/common/Table/Table.scss
+  s_0b8d3c782f8267::t_f1c757a10e00d6 9-12,24-25
+  s_0b8d3c782f8267::t_7ed7469f0ac40c 13-17,19-23
+  s_0b8d3c782f8267::t_491825b8a5f100 18
+internal/portal/src/scenes/Destination/Destination.scss
+  s_0b8d3c782f8267::t_d92ac5ce2cf160 164-165
+  s_0b8d3c782f8267::t_006cc19e6fd836 45-49,55-59
+  s_0b8d3c782f8267::t_b91d80969f9406 108-115,121
+  s_0b8d3c782f8267::t_db8a4d1ce48bfb 212-220,239-247
+  s_0b8d3c782f8267::t_851082e05998c4 6-9
+  s_0b8d3c782f8267::t_340e9b96364562 116-120
+internal/portal/src/scenes/CreateDestination/CreateDestination.scss
+  s_0b8d3c782f8267::t_f5fbe2bad4b6a9 10-15,23-26
+  s_0b8d3c782f8267::t_90fd461dd1df13 86-91
+internal/portal/src/scenes/DestinationsList/DestinationList.scss
+  s_0b8d3c782f8267::t_ddc89b82ba149b 20,25-30
+  s_0b8d3c782f8267::t_38da4b3edf3f10 48-52
+internal/portal/src/global.scss
+  s_0b8d3c782f8267::t_693941a5cea164 359,361-362,365-370
+  s_0b8d3c782f8267::t_fae7dd1114bfd2 7-10
+  s_0b8d3c782f8267::t_0d3abc5d711ba1 360,363-364
+internal/portal/src/scenes/Destination/DestinationSettings/DestinationSettings.scss
+  s_0b8d3c782f8267::t_136faf2c9aeb3b 49-54
+internal/portal/src/common/Sidebar/Sidebar.scss
+  s_0b8d3c782f8267::t_c774aac960145e 4
+  s_0b8d3c782f8267::t_93df71e7322d18 3,5-19,32-39
+internal/portal/src/scenes/Destination/Events/Attempts.scss
+  s_0b8d3c782f8267::t_a19ccf3363d216 17,23
+  s_0b8d3c782f8267::t_be04d7f682fc53 181-182
+  s_0b8d3c782f8267::t_63aedba2e8a6e6 183
+  s_0b8d3c782f8267::t_dfd1f6339f4f25 75-79,84-89,101-105
+internal/portal/src/common/MetricsChart/MetricsBreakdown.scss
+  s_0b8d3c782f8267::t_8ca012a3d7be59 49-53
+internal/portal/src/common/Table/Table.tsx
+  s_0b8d3c782f8267::t_0985a8290679d8 40-45,47-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "98d8571d37bc828d9d264fc96b330b663cbbd8e6",
+  "prompts": {},
+  "sessions": {
+    "s_0b8d3c782f8267": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3956acd3-9232-4cc7-b547-eb544b139258",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Lovly <youssef@gameboost.com>"
+    }
+  }
+}
