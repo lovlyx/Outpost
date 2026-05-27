@@ -1,0 +1,21 @@
+internal/portal/src/common/Table/Table.tsx
+  s_0b8d3c782f8267::t_b3e4e8e10bb5c0 40-42,51
+internal/portal/src/global.scss
+  s_0b8d3c782f8267::t_5a222c7aac12b4 361
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "bc545e8310fba01da46fd65177f2bd2c9859e991",
+  "prompts": {},
+  "sessions": {
+    "s_0b8d3c782f8267": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3956acd3-9232-4cc7-b547-eb544b139258",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Lovly <youssef@gameboost.com>"
+    }
+  }
+}
